@@ -39,7 +39,7 @@ jobs:
         run: HTML_DIR=html SPEC_DIR=specialization PDF_DIR=pdf ./copy-code.sh
 
       - name: Calculate short SHA
-        uses: benjlevesque/short-sha@v4.0
+        uses: benjlevesque/short-sha@v5.0
         id: short-sha
         with:
           length: 7
