@@ -514,6 +514,19 @@
                 </p>
               </card>
             </grid-col>
+            <grid-col colspan="4">
+              <card width="100">
+                <image scope="external" href="https://bootswatch.com/zephyr/thumbnail.png"/>
+                <p outputclass="text-center">
+                  <xref
+                    outputclass="link stretched-link link-underline link-underline-opacity-0"
+                    href="https://bootswatch.com/zephyr/"
+                    format="html"
+                    scope="external"
+                  ><option>zephyr</option></xref>
+                </p>
+              </card>
+            </grid-col>
           </grid-row>
         </carousel-item>
       </carousel>
